@@ -1,5 +1,18 @@
 [
   {
+    "entry": 14.97,
+    "id": 25,
+    "initial_stop": 14.97,
+    "metrics": {},
+    "provider": "tradingview",
+    "qualified": 1,
+    "scanned_at": "2026-12-04T21:01:03.858159+00:00",
+    "setup_date": "2026-12-04",
+    "symbol": "US.TTD",
+    "timeframe": "day",
+    "variant_id": "box_theory_arrow"
+  },
+  {
     "entry": 110.75,
     "id": 24,
     "initial_stop": 110.75,
