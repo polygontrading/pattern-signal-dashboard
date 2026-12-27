@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:23:04.129146+00:00",
+  "generated_at": "2026-12-27T02:23:05.313625+00:00",
   "trial_start": "2011-01-01",
   "mode": "preview",
   "equity0": 100000.0,
@@ -23465,9 +23465,9 @@
           "hit_1r": false,
           "hit_2r": false,
           "red_ref": null,
-          "last_close": 121.53,
+          "last_close": 119.17,
           "units": 1,
-          "unrealized_r": -0.6349363261033901,
+          "unrealized_r": -0.6486596499389429,
           "symbol": "QNTUSDT",
           "market": "crypto",
           "pattern": "box_theory"
@@ -23577,9 +23577,9 @@
           "hit_1r": false,
           "hit_2r": false,
           "red_ref": null,
-          "last_close": 810.37,
+          "last_close": 803.57,
           "units": 1,
-          "unrealized_r": -0.6559303069053709,
+          "unrealized_r": -0.6627237851662404,
           "symbol": "ZECUSDT",
           "market": "crypto",
           "pattern": "box_theory"
@@ -24289,22 +24289,6 @@
           "pattern": "box_theory"
         },
         {
-          "entry_date": "2026-04-23",
-          "entry": 256.5,
-          "initial_stop": 206.5,
-          "active_stop": 206.5,
-          "risk_pct": null,
-          "hit_1r": false,
-          "hit_2r": false,
-          "red_ref": null,
-          "last_close": 249.0,
-          "units": 1,
-          "unrealized_r": -0.15,
-          "symbol": "3592.TW",
-          "market": "TW",
-          "pattern": "box_theory"
-        },
-        {
           "entry_date": "2026-03-03",
           "entry": 40.279998779296875,
           "initial_stop": 32.290000915527344,
@@ -24753,6 +24737,22 @@
           "market": "US",
           "pattern": "box_theory",
           "pnl_usd": -10.0
+        },
+        {
+          "signal_date": "2026-04-21",
+          "trigger_date": "2026-04-22",
+          "entry_date": "2026-04-23",
+          "exit_date": "2026-12-15",
+          "entry": 256.5,
+          "exit": 184.5,
+          "initial_stop": 206.5,
+          "net_r": -1.4488199999999996,
+          "exit_reason": "stop_gap",
+          "units": 1,
+          "symbol": "3592.TW",
+          "market": "TW",
+          "pattern": "box_theory",
+          "pnl_usd": -724.41
         },
         {
           "signal_date": "2026-12-03",
@@ -28625,35 +28625,19 @@
           "market": "JP",
           "pattern": "box_theory",
           "pnl_usd": -532.56
-        },
-        {
-          "signal_date": "2026-05-11",
-          "trigger_date": "2026-05-14",
-          "entry_date": "2026-05-15",
-          "exit_date": "2026-06-08",
-          "entry": 7106.0,
-          "exit": 13750.0,
-          "initial_stop": 3606.0,
-          "net_r": 2.673980571428573,
-          "exit_reason": "stop_gap",
-          "units": 3,
-          "symbol": "6976.T",
-          "market": "JP",
-          "pattern": "box_theory",
-          "pnl_usd": 1336.99
         }
       ],
       "stats": {
-        "trades": 7547,
+        "trades": 7548,
         "win_pct": 43.8,
         "avg_r": 0.313,
-        "total_r": 2364.27,
-        "pnl_usd": 1182135.25,
-        "equity": 1282135.25,
+        "total_r": 2362.82,
+        "pnl_usd": 1181410.84,
+        "equity": 1281410.84,
         "max_dd_pct": -30.53,
-        "return_pct": 1182.14,
-        "recent_avg_r": 0.32,
-        "recent_trades": 1497
+        "return_pct": 1181.41,
+        "recent_avg_r": 0.318,
+        "recent_trades": 1498
       },
       "by_market": {
         "AU": {
@@ -28717,16 +28701,16 @@
           "recent_trades": 263
         },
         "TW": {
-          "trades": 1559,
+          "trades": 1560,
           "win_pct": 41.0,
-          "avg_r": 0.23,
-          "total_r": 358.52,
-          "pnl_usd": 179258.87,
-          "equity": 279258.87,
+          "avg_r": 0.229,
+          "total_r": 357.07,
+          "pnl_usd": 178534.46,
+          "equity": 278534.46,
           "max_dd_pct": -24.37,
-          "return_pct": 179.26,
-          "recent_avg_r": 0.486,
-          "recent_trades": 293
+          "return_pct": 178.53,
+          "recent_avg_r": 0.479,
+          "recent_trades": 294
         },
         "UK": {
           "trades": 677,
@@ -28765,7 +28749,7 @@
           "recent_trades": 87
         }
       },
-      "open_count": 133
+      "open_count": 132
     },
     "flagship": {
       "open": [
@@ -29466,9 +29450,9 @@
           "hit_1r": false,
           "hit_2r": false,
           "red_ref": null,
-          "last_close": 121.53,
+          "last_close": 119.17,
           "units": 1,
-          "unrealized_r": -0.6349363261033901,
+          "unrealized_r": -0.6486596499389429,
           "symbol": "QNTUSDT",
           "market": "crypto",
           "pattern": "box_theory"
@@ -29578,9 +29562,9 @@
           "hit_1r": false,
           "hit_2r": false,
           "red_ref": null,
-          "last_close": 810.37,
+          "last_close": 803.57,
           "units": 1,
-          "unrealized_r": -0.6559303069053709,
+          "unrealized_r": -0.6627237851662404,
           "symbol": "ZECUSDT",
           "market": "crypto",
           "pattern": "box_theory"
