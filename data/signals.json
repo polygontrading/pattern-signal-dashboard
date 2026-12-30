@@ -1,5 +1,18 @@
 [
   {
+    "entry": 124.3,
+    "id": 29,
+    "initial_stop": 124.3,
+    "metrics": {},
+    "provider": "tradingview",
+    "qualified": 1,
+    "scanned_at": "2026-12-30T21:01:07.333170+00:00",
+    "setup_date": "2026-12-30",
+    "symbol": "US.CIBR",
+    "timeframe": "day",
+    "variant_id": "box_theory_arrow"
+  },
+  {
     "entry": 241.98,
     "id": 26,
     "initial_stop": 241.98,
